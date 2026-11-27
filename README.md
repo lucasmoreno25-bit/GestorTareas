@@ -89,3 +89,20 @@ Añadir al menos cuatro capturas reales en `capturas/` y mantener estos nombres 
 - Completar las configuraciones de los dos emuladores, los resultados de pruebas y las capturas después de ejecutar la app.
 - Añadir los enlaces reales del repositorio GitHub y del chat de IA antes de entregar.
 - La consulta a JSONPlaceholder necesita conexión a Internet.
+  
+# Capturas de pantalla
+## Listado general
+<img width="400" height="887" alt="image" src="https://github.com/user-attachments/assets/8d9ed3ed-5d58-46d9-b21a-bf93a06a2ebe" />
+
+## Formulario de creación
+<img width="409" height="882" alt="image" src="https://github.com/user-attachments/assets/146c66ab-d3ef-4a40-862b-98dd5d0d5df5" />
+
+## Consulta a la API
+<img width="390" height="860" alt="image" src="https://github.com/user-attachments/assets/49f4f8c7-0087-44a7-bc9a-40bce761ca12" />
+
+## Interacción relevante
+Marcar como completada una tarea.
+
+<img width="391" height="878" alt="image" src="https://github.com/user-attachments/assets/fd17e9ca-a826-4210-967e-b78f12035b86" />
+
+
